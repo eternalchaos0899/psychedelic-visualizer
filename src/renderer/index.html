@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Psychedelic Visualizer</title>
+  <link rel="stylesheet" href="./ui/controls.css">
+</head>
+<body>
+  <div id="app">
+    <canvas id="visualizer-canvas"></canvas>
+
+    <div id="start-screen">
+      <h1>Psychedelic Visualizer</h1>
+      <p>Audio-reactive GPU-powered visuals</p>
+      <button id="start-btn">Start Visualizer</button>
+    </div>
+
+    <aside id="control-panel" class="hidden"></aside>
+
+    <div id="toggle-hint">Press Tab to toggle controls</div>
+  </div>
+  <script type="module" src="./renderer.ts"></script>
+</body>
+</html>
